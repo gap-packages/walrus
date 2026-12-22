@@ -37,7 +37,7 @@
 DeclareGlobalFunction("PregroupByTable");
 
 #! Companion to <Ref Func="PregroupByTable"/> which does not check the
-#! axions for a pregroup.
+#! axioms for a pregroup.
 DeclareGlobalFunction("PregroupByTableNC");
 
 #! @Arguments F, rrel, inv
@@ -83,7 +83,7 @@ DeclareGlobalFunction("PregroupOfFreeGroup");
 #!
 #! @Section Filters and Representations
 #!
-#! This section gives an overview over the filters, categories
+#! This section gives an overview of the filters, categories
 #! and representations defined by &walrus;
 #!
 DeclareCategory("IsPregroup", IsObject and IsCollection);
@@ -131,8 +131,8 @@ BindGlobal("PregroupOfFreeProductType",
 
 #! @Section Attributes, Properties, and Operations
 #!
-#! This section gives an overview over the attributes, properties,
-#! and operatins defined for pregroups.
+#! This section gives an overview of the attributes, properties,
+#! and operations defined for pregroups.
 #!
 #! @Arguments pregroup,i
 #! @Description
