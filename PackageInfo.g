@@ -56,7 +56,7 @@ ArchiveFormats := ".tar.gz",
 Status := "deposited",
 
 AbstractHTML   :=
-"""An implementation of hyperbolicity testing using an ideas
+"""An implementation of hyperbolicity testing using ideas
 by Derek Holt, Max Neunhöffer, Richard Parker, and Colva Roney-Dougal,
 and probably quite a few more""",
 

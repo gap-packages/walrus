@@ -82,7 +82,7 @@ DeclareOperation("RSymTestOp", [IsPregroupPresentation, IsRat]);
 #! fourth a rational, then this function creates a pregroup presentation from
 #! the input data and invokes <Ref Oper="RSymTestOp" Label="for
 #! IsPregroupPresentation, IsRat" /> on it. If the first
-#! argument is a pregroup presentation and the second argument is rational
+#! argument is a pregroup presentation and the second argument is a rational
 #! number, then it invokes <Ref Oper="RSymTestOp" Label="for
 #! IsPregroupPresentation, IsRat" /> on that input.
 DeclareGlobalFunction("RSymTest");
